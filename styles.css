@@ -6826,3 +6826,9 @@ body .team-photo[data-team-id="walter"] img{
   .cookie-consent__actions{ width: 100%; }
   .cookie-consent__btn{ flex: 1 1 auto; }
 }
+
+/* Cart drawer: on phones the gift card, totals and email box are taller than
+   the screen, so the whole drawer scrolls and CHECKOUT stays reachable. */
+.cart-panel{ overflow-y:auto; overscroll-behavior:contain; }
+.cart-panel__head, .cart-gift, .cart-panel__foot{ flex-shrink:0; }
+.cart-panel__body{ flex:1 0 auto; overflow:visible; }

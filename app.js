@@ -2782,7 +2782,7 @@
       } else {
         sendPurchase(fallbackValue, PIXEL_CURRENCY);
       }
-      cart = []; saveCart(); clearPromo(); renderCart();
+      cart = []; saveCart(); clearPromo(); setGiftMessage(''); renderCart();
       showCheckoutConfirmation();
     } else if (status === 'cancel'){
       showToast('CHECKOUT CANCELLED');
